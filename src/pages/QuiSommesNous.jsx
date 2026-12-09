@@ -82,11 +82,6 @@ const QuiSommesNous = () => {
             ) : (
               <p className="p-classic">{fullContent}</p>
             )}
-            <div className="certifications-list">
-              {['OCDE-CAD', 'ANALP', 'CHS', 'UNGM'].map(cert => (
-                <span key={cert} className="cert-tag">{cert}</span>
-              ))}
-            </div>
           </motion.div>
           
           <motion.div 

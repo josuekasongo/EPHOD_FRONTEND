@@ -15,7 +15,7 @@ export const LanguageProvider = ({ children }) => {
   };
 
   const t = (translations, key) => {
-    return translations[language]?.[key] || key;
+    return translations[language]?.[key] || translations.fr?.[key] || key;
   };
 
   return (

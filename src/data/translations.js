@@ -76,8 +76,7 @@ const translations = {
     // Home
     hero_title: "Expertise & Conseil en RDC",
     hero_subtitle: "EPHOD CONSULTING vous accompagne dans vos projets de développement et d'ingénierie.",
-    home_rdc_highlight: "République Démocratique du Congo",
-    home_lead_consultancy: "Leader de la consultante stratégique et technique en ",
+    home_lead_consultancy: "Leader de la consultance stratégique et technique.",
     home_start_project: "Lancer un projet",
     home_expertise_title: "NOS DOMAINES D'EXPERTISE",
     home_expertise_subtitle: "Une expertise multisectorielle pour répondre aux défis complexes du développement et de l'action humanitaire.",
@@ -177,8 +176,7 @@ const translations = {
     // Home
     hero_title: "Expertise & Consulting in DRC",
     hero_subtitle: "EPHOD CONSULTING supports you in your development and engineering projects.",
-    home_rdc_highlight: "Democratic Republic of Congo",
-    home_lead_consultancy: "Leader in strategic and technical consultancy in ",
+    home_lead_consultancy: "Leader in strategic and technical consultancy.",
     home_start_project: "Start a project",
     home_expertise_title: "OUR AREAS OF EXPERTISE",
     home_expertise_subtitle: "Multisectoral expertise to meet the complex challenges of development and humanitarian action.",

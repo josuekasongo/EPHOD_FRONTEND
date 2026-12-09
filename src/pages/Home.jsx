@@ -189,8 +189,7 @@ const Home = () => {
             transition={{ delay: 2, duration: 1.2 }}
           >
             <p>
-              {t(translations, 'home_lead_consultancy')}{' '}
-              <span className="text-highlight">{t(translations, 'home_rdc_highlight')}</span>.
+              {t(translations, 'home_lead_consultancy')}
             </p>
           </motion.div>
 
